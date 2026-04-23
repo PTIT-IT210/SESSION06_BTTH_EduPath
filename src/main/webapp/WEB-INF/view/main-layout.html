@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org"
+      xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout">
+<head>
+  <title>Course App</title>
+  <style>
+    body {
+      margin: 20px;
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 100%;
+    }
+
+    th, td {
+      padding: 8px;
+      text-align: left;
+      border: 1px solid #ccc;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 5px;
+    }
+
+    input, textarea, select {
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+<body>
+<header>
+  <h1>🎓 Logo Trung Tâm</h1>
+  <p>Slogan: "Học để vươn xa"</p>
+</header>
+<nav>
+  <a th:href="@{/course/list}">Danh sách khóa học</a>
+  <a th:href="@{/consult}">Đăng ký tư vấn</a>
+</nav>
+<section layout:fragment="content"></section>
+</body>
+</html>
